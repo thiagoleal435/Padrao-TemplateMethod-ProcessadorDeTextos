@@ -5,11 +5,14 @@ convertem um texto para maiusculas ou minusculas.
 
 ## Estrutura
 
-- `ProcessadorTexto`: classe abstrata que define o algoritmo de conversao em
-  etapas fixas: extrair caracteres, converter cada caractere e montar o texto.
-- `TudoMaiuscula`: especializa a etapa de conversao para maiusculas.
-- `TudoMinuscula`: especializa a etapa de conversao para minusculas.
-- `Main`: demonstra as duas conversoes.
+- `src/main/java/ProcessadorTexto.java`: classe abstrata que define o algoritmo
+  de conversao em etapas fixas: extrair caracteres, converter cada caractere e
+  montar o texto.
+- `src/main/java/TudoMaiuscula.java`: especializa a etapa de conversao para
+  maiusculas.
+- `src/main/java/TudoMinuscula.java`: especializa a etapa de conversao para
+  minusculas.
+- `src/main/java/Main.java`: demonstra as duas conversoes.
 
 O metodo `converterTexto` e o Template Method: ele controla a ordem das etapas
 comuns e nao pode ser sobrescrito. Cada processador concreto implementa apenas
@@ -21,8 +24,8 @@ Execute os comandos na raiz do repositorio, com o JDK instalado e `javac` e
 `java` disponiveis no `PATH`:
 
 ```sh
-javac *.java
-java Main
+javac -d out src/main/java/*.java
+java -cp out Main
 ```
 
 Saida esperada:
